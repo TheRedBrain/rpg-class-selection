@@ -85,12 +85,12 @@
             "upgrade_entry_list": [
                 {
                     "upgrade_identifier": "rpgclassselection:war_archer_tier_5_spell_1",
-                    "title": "spell.archers_expansion.fan_of_fire.name",
-                    "icon_path": "archers_expansion:textures/spell/fan_of_fire.png",
+                    "title": "spell.lne_archers.fan_of_fire.name",
+                    "icon_path": "lne_archers:textures/spell/fan_of_fire.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "archers_expansion:fan_of_fire"
+                            "spell_identifier": "lne_archers:fan_of_fire"
                         }
                     ]
                 }

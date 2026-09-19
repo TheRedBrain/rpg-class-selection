@@ -85,12 +85,12 @@
             "upgrade_entry_list": [
                 {
                     "upgrade_identifier": "rpgclassselection:deadeye_tier_5_spell_1",
-                    "title": "spell.archers_expansion.infiltrators_arrow.name",
-                    "icon_path": "archers_expansion:textures/spell/infiltrators_arrow.png",
+                    "title": "spell.lne_archers.infiltrators_arrow.name",
+                    "icon_path": "lne_archers:textures/spell/infiltrators_arrow.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "archers_expansion:infiltrators_arrow"
+                            "spell_identifier": "lne_archers:infiltrators_arrow"
                         }
                     ]
                 }

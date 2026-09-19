@@ -87,23 +87,23 @@
             "upgrade_entry_list": [
                 {
                     "upgrade_identifier": "rpgclassselection:earth_wizard_tier_1_passive_1",
-                    "title": "spell.mrpgc_skill_tree.earth_wizard_tier_1_passive_1.name",
-                    "icon_path": "mrpgc_skill_tree:textures/spell/earth_wizard_tier_1_passive_1.png",
+                    "title": "spell.mrpgc_skill_tree.earth_tier_1_passive_1.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/earth_tier_1_passive_1.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:earth_wizard_tier_1_passive_1"
+                            "spell_identifier": "mrpgc_skill_tree:earth_tier_1_passive_1"
                         }
                     ]
                 },
                 {
                     "upgrade_identifier": "rpgclassselection:earth_wizard_tier_1_passive_2",
-                    "title": "spell.mrpgc_skill_tree.earth_wizard_tier_1_passive_2.name",
-                    "icon_path": "mrpgc_skill_tree:textures/spell/earth_wizard_tier_1_passive_2.png",
+                    "title": "spell.mrpgc_skill_tree.earth_tier_1_passive_2.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/earth_tier_1_passive_2.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:earth_wizard_tier_1_passive_2"
+                            "spell_identifier": "mrpgc_skill_tree:earth_tier_1_passive_2"
                         }
                     ]
                 }
@@ -113,45 +113,45 @@
             "upgrade_entry_list": [
                 {
                     "upgrade_identifier": "rpgclassselection:earth_wizard_tier_2_spell_1_modifier_1",
-                    "title": "spell.mrpgc_skill_tree.earth_wizard_tier_2_spell_1_modifier_1.name",
+                    "title": "spell.mrpgc_skill_tree.earth_tier_2_spell_1_modifier_1.name",
                     "icon_path": "elemental_wizards_rpg:textures/spell/terra_stone_flesh.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:earth_wizard_tier_2_spell_1_modifier_1"
+                            "spell_identifier": "mrpgc_skill_tree:earth_tier_2_spell_1_modifier_1"
                         }
                     ]
                 },
                 {
                     "upgrade_identifier": "rpgclassselection:earth_wizard_tier_2_spell_1_modifier_2",
-                    "title": "spell.mrpgc_skill_tree.earth_wizard_tier_2_spell_1_modifier_2.name",
+                    "title": "spell.mrpgc_skill_tree.earth_tier_2_spell_1_modifier_2.name",
                     "icon_path": "elemental_wizards_rpg:textures/spell/terra_stone_flesh.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:earth_wizard_tier_2_spell_1_modifier_2"
+                            "spell_identifier": "mrpgc_skill_tree:earth_tier_2_spell_1_modifier_2"
                         }
                     ]
                 },
                 {
                     "upgrade_identifier": "rpgclassselection:earth_wizard_tier_2_spell_2_modifier_1",
-                    "title": "spell.mrpgc_skill_tree.earth_wizard_tier_2_spell_2_modifier_1.name",
+                    "title": "spell.mrpgc_skill_tree.earth_tier_2_spell_2_modifier_1.name",
                     "icon_path": "elemental_wizards_rpg:textures/spell/terra_impale.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:earth_wizard_tier_2_spell_2_modifier_1"
+                            "spell_identifier": "mrpgc_skill_tree:earth_tier_2_spell_2_modifier_1"
                         }
                     ]
                 },
                 {
                     "upgrade_identifier": "rpgclassselection:earth_wizard_tier_2_spell_2_modifier_2",
-                    "title": "spell.mrpgc_skill_tree.earth_wizard_tier_2_spell_2_modifier_2.name",
+                    "title": "spell.mrpgc_skill_tree.earth_tier_2_spell_2_modifier_2.name",
                     "icon_path": "elemental_wizards_rpg:textures/spell/terra_impale.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:earth_wizard_tier_2_spell_2_modifier_2"
+                            "spell_identifier": "mrpgc_skill_tree:earth_tier_2_spell_2_modifier_2"
                         }
                     ]
                 }
@@ -161,23 +161,23 @@
             "upgrade_entry_list": [
                 {
                     "upgrade_identifier": "rpgclassselection:earth_wizard_tier_2_passive_1",
-                    "title": "spell.mrpgc_skill_tree.earth_wizard_tier_2_passive_1.name",
-                    "icon_path": "mrpgc_skill_tree:textures/spell/earth_wizard_tier_2_passive_1.png",
+                    "title": "spell.mrpgc_skill_tree.earth_tier_2_passive_1.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/earth_tier_2_passive_1.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:earth_wizard_tier_2_passive_1"
+                            "spell_identifier": "mrpgc_skill_tree:earth_tier_2_passive_1"
                         }
                     ]
                 },
                 {
                     "upgrade_identifier": "rpgclassselection:earth_wizard_tier_2_passive_2",
-                    "title": "spell.mrpgc_skill_tree.earth_wizard_tier_2_passive_2.name",
-                    "icon_path": "mrpgc_skill_tree:textures/spell/earth_wizard_tier_2_passive_2.png",
+                    "title": "spell.mrpgc_skill_tree.earth_tier_2_passive_2.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/earth_tier_2_passive_2.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:earth_wizard_tier_2_passive_2"
+                            "spell_identifier": "mrpgc_skill_tree:earth_tier_2_passive_2"
                         }
                     ]
                 }
@@ -187,45 +187,45 @@
             "upgrade_entry_list": [
                 {
                     "upgrade_identifier": "rpgclassselection:earth_wizard_tier_3_spell_1_modifier_1",
-                    "title": "spell.mrpgc_skill_tree.earth_wizard_tier_3_spell_1_modifier_1.name",
+                    "title": "spell.mrpgc_skill_tree.earth_tier_3_spell_1_modifier_1.name",
                     "icon_path": "elemental_wizards_rpg:textures/spell/terra_shattering_stone.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:earth_wizard_tier_3_spell_1_modifier_1"
+                            "spell_identifier": "mrpgc_skill_tree:earth_tier_3_spell_1_modifier_1"
                         }
                     ]
                 },
                 {
                     "upgrade_identifier": "rpgclassselection:earth_wizard_tier_3_spell_1_modifier_2",
-                    "title": "spell.mrpgc_skill_tree.earth_wizard_tier_3_spell_1_modifier_2.name",
+                    "title": "spell.mrpgc_skill_tree.earth_tier_3_spell_1_modifier_2.name",
                     "icon_path": "elemental_wizards_rpg:textures/spell/terra_shattering_stone.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:earth_wizard_tier_3_spell_1_modifier_2"
+                            "spell_identifier": "mrpgc_skill_tree:earth_tier_3_spell_1_modifier_2"
                         }
                     ]
                 },
                 {
                     "upgrade_identifier": "rpgclassselection:earth_wizard_tier_3_spell_2_modifier_1",
-                    "title": "spell.mrpgc_skill_tree.earth_wizard_tier_3_spell_2_modifier_1.name",
+                    "title": "spell.mrpgc_skill_tree.earth_tier_3_spell_2_modifier_1.name",
                     "icon_path": "elemental_wizards_rpg:textures/spell/terra_drip_circle.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:earth_wizard_tier_3_spell_2_modifier_1"
+                            "spell_identifier": "mrpgc_skill_tree:earth_tier_3_spell_2_modifier_1"
                         }
                     ]
                 },
                 {
                     "upgrade_identifier": "rpgclassselection:earth_wizard_tier_3_spell_2_modifier_2",
-                    "title": "spell.mrpgc_skill_tree.earth_wizard_tier_3_spell_2_modifier_2.name",
+                    "title": "spell.mrpgc_skill_tree.earth_tier_3_spell_2_modifier_2.name",
                     "icon_path": "elemental_wizards_rpg:textures/spell/terra_drip_circle.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:earth_wizard_tier_3_spell_2_modifier_2"
+                            "spell_identifier": "mrpgc_skill_tree:earth_tier_3_spell_2_modifier_2"
                         }
                     ]
                 }
@@ -235,23 +235,23 @@
             "upgrade_entry_list": [
                 {
                     "upgrade_identifier": "rpgclassselection:earth_wizard_tier_3_passive_1",
-                    "title": "spell.mrpgc_skill_tree.earth_wizard_tier_3_passive_1.name",
-                    "icon_path": "mrpgc_skill_tree:textures/spell/earth_wizard_tier_3_passive_1.png",
+                    "title": "spell.mrpgc_skill_tree.earth_tier_3_passive_1.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/earth_tier_3_passive_1.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:earth_wizard_tier_3_passive_1"
+                            "spell_identifier": "mrpgc_skill_tree:earth_tier_3_passive_1"
                         }
                     ]
                 },
                 {
                     "upgrade_identifier": "rpgclassselection:earth_wizard_tier_3_passive_2",
-                    "title": "spell.mrpgc_skill_tree.earth_wizard_tier_3_passive_2.name",
-                    "icon_path": "mrpgc_skill_tree:textures/spell/earth_wizard_tier_3_passive_2.png",
+                    "title": "spell.mrpgc_skill_tree.earth_tier_3_passive_2.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/earth_tier_3_passive_2.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:earth_wizard_tier_3_passive_2"
+                            "spell_identifier": "mrpgc_skill_tree:earth_tier_3_passive_2"
                         }
                     ]
                 }
@@ -261,45 +261,45 @@
             "upgrade_entry_list": [
                 {
                     "upgrade_identifier": "rpgclassselection:earth_wizard_tier_4_spell_1_modifier_1",
-                    "title": "spell.mrpgc_skill_tree.earth_wizard_tier_4_spell_1_modifier_1.name",
+                    "title": "spell.mrpgc_skill_tree.earth_tier_4_spell_1_modifier_1.name",
                     "icon_path": "elemental_wizards_rpg:textures/spell/terra_earthquake.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:earth_wizard_tier_4_spell_1_modifier_1"
+                            "spell_identifier": "mrpgc_skill_tree:earth_tier_4_spell_1_modifier_1"
                         }
                     ]
                 },
                 {
                     "upgrade_identifier": "rpgclassselection:earth_wizard_tier_4_spell_1_modifier_2",
-                    "title": "spell.mrpgc_skill_tree.earth_wizard_tier_4_spell_1_modifier_2.name",
+                    "title": "spell.mrpgc_skill_tree.earth_tier_4_spell_1_modifier_2.name",
                     "icon_path": "elemental_wizards_rpg:textures/spell/terra_earthquake.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:earth_wizard_tier_4_spell_1_modifier_2"
+                            "spell_identifier": "mrpgc_skill_tree:earth_tier_4_spell_1_modifier_2"
                         }
                     ]
                 },
                 {
                     "upgrade_identifier": "rpgclassselection:earth_wizard_tier_4_spell_2_modifier_1",
-                    "title": "spell.mrpgc_skill_tree.earth_wizard_tier_4_spell_2_modifier_1.name",
+                    "title": "spell.mrpgc_skill_tree.earth_tier_4_spell_2_modifier_1.name",
                     "icon_path": "elemental_wizards_rpg:textures/spell/terra_earth_golem.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:earth_wizard_tier_4_spell_2_modifier_1"
+                            "spell_identifier": "mrpgc_skill_tree:earth_tier_4_spell_2_modifier_1"
                         }
                     ]
                 },
                 {
                     "upgrade_identifier": "rpgclassselection:earth_wizard_tier_4_spell_2_modifier_2",
-                    "title": "spell.mrpgc_skill_tree.earth_wizard_tier_4_spell_2_modifier_2.name",
+                    "title": "spell.mrpgc_skill_tree.earth_tier_4_spell_2_modifier_2.name",
                     "icon_path": "elemental_wizards_rpg:textures/spell/terra_earth_golem.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:earth_wizard_tier_4_spell_2_modifier_2"
+                            "spell_identifier": "mrpgc_skill_tree:earth_tier_4_spell_2_modifier_2"
                         }
                     ]
                 }

@@ -20,6 +20,8 @@ public class ServerConfig extends Config {
 
 	public ValidatedBoolean disable_skill_tree_rpg_series = new ValidatedBoolean(true);
 
+	public ValidatedBoolean enable_debug_logging = new ValidatedBoolean(true);
+
 	public HotkeySettings hotkeySettings = new HotkeySettings();
 
 	public static class HotkeySettings extends ConfigSection {

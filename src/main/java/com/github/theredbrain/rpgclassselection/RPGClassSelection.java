@@ -242,6 +242,9 @@ public class RPGClassSelection implements ModInitializer {
 									Optional<RegistryEntry.Reference<Spell>> optionalSpellReference = player.getServerWorld().getRegistryManager().get(SpellRegistry.KEY).getEntry(Identifier.of(upgradeEntryComponent.spell_identifier()));
 
 									if (optionalSpellReference.isEmpty()) {
+										if (RPGClassSelectionConfigs.SERVER_CONFIG.enable_debug_logging.get()) {
+											info("invalid spell: " + upgradeEntryComponent.spell_identifier() + " in class: " + rpgClass.class_identifier());
+										}
 										upgradeEntryIsValid = false;
 									}
 								} else if (Objects.equals(upgradeEntryComponent.type(), UpgradeEntryComponent.Type.ATTRIBUTE_MODIFIER.asString())) {
@@ -249,6 +252,9 @@ public class RPGClassSelection implements ModInitializer {
 									Optional<RegistryEntry.Reference<EntityAttribute>> optionalEntityAttributeReference = player.getServerWorld().getRegistryManager().get(RegistryKeys.ATTRIBUTE).getEntry(Identifier.of(upgradeEntryComponent.attribute_identifier()));
 
 									if (optionalEntityAttributeReference.isEmpty()) {
+										if (RPGClassSelectionConfigs.SERVER_CONFIG.enable_debug_logging.get()) {
+											info("invalid attribute: " + upgradeEntryComponent.attribute_identifier() + " in class: " + rpgClass.class_identifier());
+										}
 										upgradeEntryIsValid = false;
 									}
 								}

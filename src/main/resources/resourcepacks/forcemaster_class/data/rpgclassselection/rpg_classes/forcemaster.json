@@ -18,8 +18,8 @@
                 },
                 {
                     "upgrade_identifier": "rpgclassselection:forcemaster_tier_2_spell_2",
-                    "title": "spell.forcemaster_rpg.stonehand.name",
-                    "icon_path": "forcemaster_rpg:textures/spell/stonehand.png",
+                    "title": "spell.forcemaster_rpg.baraqijal_esna.name",
+                    "icon_path": "forcemaster_rpg:textures/spell/baraqijal_esna.png",
                     "component_list": [
                         {
                             "type": "spell",

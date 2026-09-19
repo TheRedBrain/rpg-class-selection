@@ -114,7 +114,7 @@
                 {
                     "upgrade_identifier": "rpgclassselection:berserker_tier_2_spell_1_modifier_1",
                     "title": "spell.mrpgc_skill_tree.berserker_tier_2_spell_1_modifier_1.name",
-                    "icon_path": "berserker:textures/spell/apprehend.png",
+                    "icon_path": "berserker_rpg:textures/spell/apprehend.png",
                     "component_list": [
                         {
                             "type": "spell",
@@ -125,7 +125,7 @@
                 {
                     "upgrade_identifier": "rpgclassselection:berserker_tier_2_spell_1_modifier_2",
                     "title": "spell.mrpgc_skill_tree.berserker_tier_2_spell_1_modifier_2.name",
-                    "icon_path": "berserker:textures/spell/apprehend.png",
+                    "icon_path": "berserker_rpg:textures/spell/apprehend.png",
                     "component_list": [
                         {
                             "type": "spell",
@@ -136,7 +136,7 @@
                 {
                     "upgrade_identifier": "rpgclassselection:berserker_tier_2_spell_2_modifier_1",
                     "title": "spell.mrpgc_skill_tree.berserker_tier_2_spell_2_modifier_1.name",
-                    "icon_path": "berserker:textures/spell/wild_rage.png",
+                    "icon_path": "berserker_rpg:textures/spell/wild_rage.png",
                     "component_list": [
                         {
                             "type": "spell",
@@ -147,7 +147,7 @@
                 {
                     "upgrade_identifier": "rpgclassselection:berserker_tier_2_spell_2_modifier_2",
                     "title": "spell.mrpgc_skill_tree.berserker_tier_2_spell_2_modifier_2.name",
-                    "icon_path": "berserker:textures/spell/wild_rage.png",
+                    "icon_path": "berserker_rpg:textures/spell/wild_rage.png",
                     "component_list": [
                         {
                             "type": "spell",
@@ -188,7 +188,7 @@
                 {
                     "upgrade_identifier": "rpgclassselection:berserker_tier_3_spell_1_modifier_1",
                     "title": "spell.mrpgc_skill_tree.berserker_tier_3_spell_1_modifier_1.name",
-                    "icon_path": "berserker:textures/spell/outrage.png",
+                    "icon_path": "berserker_rpg:textures/spell/outrage.png",
                     "component_list": [
                         {
                             "type": "spell",
@@ -199,7 +199,7 @@
                 {
                     "upgrade_identifier": "rpgclassselection:berserker_tier_3_spell_1_modifier_2",
                     "title": "spell.mrpgc_skill_tree.berserker_tier_3_spell_1_modifier_2.name",
-                    "icon_path": "berserker:textures/spell/outrage.png",
+                    "icon_path": "berserker_rpg:textures/spell/outrage.png",
                     "component_list": [
                         {
                             "type": "spell",
@@ -210,7 +210,7 @@
                 {
                     "upgrade_identifier": "rpgclassselection:berserker_tier_3_spell_2_modifier_1",
                     "title": "spell.mrpgc_skill_tree.berserker_tier_3_spell_2_modifier_1.name",
-                    "icon_path": "berserker:textures/spell/bloody_strike.png",
+                    "icon_path": "berserker_rpg:textures/spell/bloody_strike.png",
                     "component_list": [
                         {
                             "type": "spell",
@@ -221,7 +221,7 @@
                 {
                     "upgrade_identifier": "rpgclassselection:berserker_tier_3_spell_2_modifier_2",
                     "title": "spell.mrpgc_skill_tree.berserker_tier_3_spell_2_modifier_2.name",
-                    "icon_path": "berserker:textures/spell/bloody_strike.png",
+                    "icon_path": "berserker_rpg:textures/spell/bloody_strike.png",
                     "component_list": [
                         {
                             "type": "spell",
@@ -262,7 +262,7 @@
                 {
                     "upgrade_identifier": "rpgclassselection:berserker_tier_4_spell_1_modifier_1",
                     "title": "spell.mrpgc_skill_tree.berserker_tier_4_spell_1_modifier_1.name",
-                    "icon_path": "berserker:textures/spell/northerners_guillotine.png",
+                    "icon_path": "berserker_rpg:textures/spell/northerners_guillotine.png",
                     "component_list": [
                         {
                             "type": "spell",
@@ -273,7 +273,7 @@
                 {
                     "upgrade_identifier": "rpgclassselection:berserker_tier_4_spell_1_modifier_2",
                     "title": "spell.mrpgc_skill_tree.berserker_tier_4_spell_1_modifier_2.name",
-                    "icon_path": "berserker:textures/spell/northerners_guillotine.png",
+                    "icon_path": "berserker_rpg:textures/spell/northerners_guillotine.png",
                     "component_list": [
                         {
                             "type": "spell",
@@ -284,7 +284,7 @@
                 {
                     "upgrade_identifier": "rpgclassselection:berserker_tier_4_spell_2_modifier_1",
                     "title": "spell.mrpgc_skill_tree.berserker_tier_4_spell_2_modifier_1.name",
-                    "icon_path": "berserker:textures/spell/blood_reckoning.png",
+                    "icon_path": "berserker_rpg:textures/spell/blood_reckoning.png",
                     "component_list": [
                         {
                             "type": "spell",
@@ -295,7 +295,7 @@
                 {
                     "upgrade_identifier": "rpgclassselection:berserker_tier_4_spell_2_modifier_2",
                     "title": "spell.mrpgc_skill_tree.berserker_tier_4_spell_2_modifier_2.name",
-                    "icon_path": "berserker:textures/spell/blood_reckoning.png",
+                    "icon_path": "berserker_rpg:textures/spell/blood_reckoning.png",
                     "component_list": [
                         {
                             "type": "spell",
