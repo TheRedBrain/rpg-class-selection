@@ -204,9 +204,19 @@ public class RPGClassSelection implements ModInitializer {
 
 			Optional<LootContextPredicate> optionalEntityPredicate;
 
-			for (Map.Entry<RegistryKey<RPGClass>, RPGClass> entry : player.getWorld().getRegistryManager().get(CustomDynamicRegistries.RPG_CLASS_REGISTRY_KEY).getEntrySet()) {
-				RPGClass rpgClass = entry.getValue();
+			List<RPGClass> validRpgClasses = new ArrayList<>();
 
+			for (Map.Entry<RegistryKey<RPGClass>, RPGClass> entry : player.getWorld().getRegistryManager().get(CustomDynamicRegistries.RPG_CLASS_REGISTRY_KEY).getEntrySet()) {
+				if (!entry.getValue().class_identifier().equals(entry.getKey().getValue().toString())) {
+					if (RPGClassSelectionConfigs.SERVER_CONFIG.enable_debug_logging.get()) {
+						info("invalid class_identifier: " + entry.getValue().class_identifier() + " in class: " + entry.getKey().getValue().toString());
+					}
+					continue;
+				}
+				validRpgClasses.add(entry.getValue());
+			}
+
+			for (RPGClass rpgClass : validRpgClasses.stream().sorted().toList()) {
 				boolean isClassUnlocked = true;
 				List<ClassSelectionScreenHandler.ClassSelectionScreenData.ClassUnlockStateData.UpgradeUnlockStateData> upgradeUnlockStateDataList = new ArrayList<>();
 
@@ -216,7 +226,7 @@ public class RPGClassSelection implements ModInitializer {
 					isClassUnlocked = optionalEntityPredicate.get().test(EntityPredicate.createAdvancementEntityLootContext(player, player));
 				}
 
-				boolean isCurrentClass = entry.getKey().getValue().toString().equals(currentClassIdentifierString);
+				boolean isCurrentClass = rpgClass.class_identifier().equals(currentClassIdentifierString);
 
 				List<DisplayedRPGClass.DisplayedUpgradeEntryGroup> displayedUpgradeEntryGroupList = new ArrayList<>();
 				if (isClassUnlocked || isCurrentClass) {
@@ -315,7 +325,7 @@ public class RPGClassSelection implements ModInitializer {
 
 				}
 
-				boolean isInitialClass = entry.getKey().getValue().toString().equals(initial_class_identifier_string);
+				boolean isInitialClass = rpgClass.class_identifier().equals(initial_class_identifier_string);
 
 				if ((isClassUnlocked || rpgClass.visible_when_locked() || isCurrentClass)
 						&& (isCurrentClass || allow_changing_class)

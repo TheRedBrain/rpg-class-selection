@@ -4,6 +4,7 @@ import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.minecraft.predicate.entity.EntityPredicate;
 import net.minecraft.predicate.entity.LootContextPredicate;
+import org.jetbrains.annotations.NotNull;
 
 import java.util.List;
 import java.util.Optional;
@@ -15,7 +16,7 @@ public record RPGClass(
 		String description,
 		String locked_description,
 		List<UpgradeEntryGroup> upgrade_entry_group_list
-) {
+) implements Comparable<RPGClass> {
 
 	public static final Codec<RPGClass> CODEC = RecordCodecBuilder.create(instance -> instance.group(
 			Codec.STRING.optionalFieldOf("class_identifier", "").forGetter(x -> x.class_identifier),
@@ -42,6 +43,10 @@ public record RPGClass(
 		this.upgrade_entry_group_list = upgrade_entry_group_list != null ? upgrade_entry_group_list : List.of();
 	}
 
+	@Override
+	public int compareTo(@NotNull RPGClass o) {
+		return this.class_identifier().compareTo(o.class_identifier());
+	}
 
 	public record UpgradeEntryGroup(
 			List<UpgradeEntry> upgrade_entry_list
