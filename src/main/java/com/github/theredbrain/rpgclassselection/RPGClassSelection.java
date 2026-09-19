@@ -100,7 +100,11 @@ public class RPGClassSelection implements ModInitializer {
 				}
 			}
 			if (isArchersExpansionLoaded) {
-				ResourceManagerHelper.registerBuiltinResourcePack(identifier("archers_expansion_classes"), modContainer.get(), Text.translatable("resourcepack.rpgclassselection.archers_expansion_classes.name"), ResourcePackActivationType.DEFAULT_ENABLED);
+				if (isLneArchersLoaded) {
+					ResourceManagerHelper.registerBuiltinResourcePack(identifier("lne_archers_expansion_classes"), modContainer.get(), Text.translatable("resourcepack.rpgclassselection.archers_expansion_classes.name"), ResourcePackActivationType.DEFAULT_ENABLED);
+				} else {
+					ResourceManagerHelper.registerBuiltinResourcePack(identifier("archers_expansion_classes"), modContainer.get(), Text.translatable("resourcepack.rpgclassselection.archers_expansion_classes.name"), ResourcePackActivationType.DEFAULT_ENABLED);
+				}
 			}
 			if (isBardsLoaded) {
 				ResourceManagerHelper.registerBuiltinResourcePack(identifier("bard_class"), modContainer.get(), Text.translatable("resourcepack.rpgclassselection.bard_class.name"), ResourcePackActivationType.DEFAULT_ENABLED);
@@ -113,7 +117,11 @@ public class RPGClassSelection implements ModInitializer {
 				ResourceManagerHelper.registerBuiltinResourcePack(identifier("druids_class"), modContainer.get(), Text.translatable("resourcepack.rpgclassselection.druids_class.name"), ResourcePackActivationType.DEFAULT_ENABLED);
 			}
 			if (isElementalWizardsLoaded) {
-				ResourceManagerHelper.registerBuiltinResourcePack(identifier("elemental_wizards_classes"), modContainer.get(), Text.translatable("resourcepack.rpgclassselection.elemental_wizards_classes.name"), ResourcePackActivationType.DEFAULT_ENABLED);
+				if (isLneWizardsLoaded) {
+					ResourceManagerHelper.registerBuiltinResourcePack(identifier("lne_elemental_wizards_classes"), modContainer.get(), Text.translatable("resourcepack.rpgclassselection.elemental_wizards_classes.name"), ResourcePackActivationType.DEFAULT_ENABLED);
+				} else {
+					ResourceManagerHelper.registerBuiltinResourcePack(identifier("elemental_wizards_classes"), modContainer.get(), Text.translatable("resourcepack.rpgclassselection.elemental_wizards_classes.name"), ResourcePackActivationType.DEFAULT_ENABLED);
+				}
 			}
 			if (isForcemasterLoaded) {
 				ResourceManagerHelper.registerBuiltinResourcePack(identifier("forcemaster_class"), modContainer.get(), Text.translatable("resourcepack.rpgclassselection.forcemaster_class.name"), ResourcePackActivationType.DEFAULT_ENABLED);

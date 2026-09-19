@@ -81,21 +81,7 @@
                 }
             ]
         },
-        {
-            "upgrade_entry_list": [
-                {
-                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_5_spell_1",
-                    "title": "spell.archers_expansion.winters_grip.name",
-                    "icon_path": "archers_expansion:textures/spell/winters_grip.png",
-                    "component_list": [
-                        {
-                            "type": "spell",
-                            "spell_identifier": "archers_expansion:winters_grip"
-                        }
-                    ]
-                }
-            ]
-        },
+        {},
         {},
         {
             "upgrade_entry_list": [

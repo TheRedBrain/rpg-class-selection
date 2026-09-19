@@ -81,21 +81,7 @@
                 }
             ]
         },
-        {
-            "upgrade_entry_list": [
-                {
-                    "upgrade_identifier": "rpgclassselection:water_wizard_tier_5_spell_1",
-                    "title": "spell.lne_wizards.aqua_explosive_bubbles.name",
-                    "icon_path": "lne_wizards:textures/spell/aqua_explosive_bubbles.png",
-                    "component_list": [
-                        {
-                            "type": "spell",
-                            "spell_identifier": "lne_wizards:aqua_explosive_bubbles"
-                        }
-                    ]
-                }
-            ]
-        },
+        {},
         {},
         {
             "upgrade_entry_list": [

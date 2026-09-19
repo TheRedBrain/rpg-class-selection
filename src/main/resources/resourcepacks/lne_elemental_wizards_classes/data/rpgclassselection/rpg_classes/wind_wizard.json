@@ -1,0 +1,323 @@
+{
+    "class_identifier": "rpgclassselection:wind_wizard",
+    "description": "class_selection_screen.rpgclassselection.wind_wizard.description",
+    "locked_description": "class_selection_screen.rpgclassselection.wind_wizard.locked_description",
+    "upgrade_entry_group_list": [
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_2_spell_1",
+                    "title": "spell.elemental_wizards_rpg.wind_aeroblast.name",
+                    "icon_path": "elemental_wizards_rpg:textures/spell/wind_aeroblast.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "elemental_wizards_rpg:wind_aeroblast"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_2_spell_2",
+                    "title": "spell.elemental_wizards_rpg.wind_twister.name",
+                    "icon_path": "elemental_wizards_rpg:textures/spell/wind_twister.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "elemental_wizards_rpg:wind_twister"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_3_spell_1",
+                    "title": "spell.elemental_wizards_rpg.wind_updraft.name",
+                    "icon_path": "elemental_wizards_rpg:textures/spell/wind_updraft.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "elemental_wizards_rpg:wind_updraft"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_3_spell_2",
+                    "title": "spell.elemental_wizards_rpg.wind_windfield.name",
+                    "icon_path": "elemental_wizards_rpg:textures/spell/wind_windfield.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "elemental_wizards_rpg:wind_windfield"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_4_spell_1",
+                    "title": "spell.elemental_wizards_rpg.wind_tornado.name",
+                    "icon_path": "elemental_wizards_rpg:textures/spell/wind_tornado.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "elemental_wizards_rpg:wind_tornado"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_4_spell_2",
+                    "title": "spell.elemental_wizards_rpg.wind_stormdraft.name",
+                    "icon_path": "elemental_wizards_rpg:textures/spell/wind_stormdraft.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "elemental_wizards_rpg:wind_stormdraft"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_5_spell_1",
+                    "title": "spell.lne_wizards.wind_aeroburst.name",
+                    "icon_path": "lne_wizards:textures/spell/wind_aeroburst.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "lne_wizards:wind_aeroburst"
+                        }
+                    ]
+                }
+            ]
+        },
+        {},
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_1_passive_1",
+                    "title": "spell.mrpgc_skill_tree.wind_wizard_tier_1_passive_1.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/wind_wizard_tier_1_passive_1.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:wind_wizard_tier_1_passive_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_1_passive_2",
+                    "title": "spell.mrpgc_skill_tree.wind_wizard_tier_1_passive_2.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/wind_wizard_tier_1_passive_2.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:wind_wizard_tier_1_passive_2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_2_spell_1_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.wind_wizard_tier_2_spell_1_modifier_1.name",
+                    "icon_path": "elemental_wizards_rpg:textures/spell/wind_aeroblast.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:wind_wizard_tier_2_spell_1_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_2_spell_1_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.wind_wizard_tier_2_spell_1_modifier_2.name",
+                    "icon_path": "elemental_wizards_rpg:textures/spell/wind_aeroblast.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:wind_wizard_tier_2_spell_1_modifier_2"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_2_spell_2_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.wind_wizard_tier_2_spell_2_modifier_1.name",
+                    "icon_path": "elemental_wizards_rpg:textures/spell/wind_twister.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:wind_wizard_tier_2_spell_2_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_2_spell_2_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.wind_wizard_tier_2_spell_2_modifier_2.name",
+                    "icon_path": "elemental_wizards_rpg:textures/spell/wind_twister.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:wind_wizard_tier_2_spell_2_modifier_2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_2_passive_1",
+                    "title": "spell.mrpgc_skill_tree.wind_wizard_tier_2_passive_1.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/wind_wizard_tier_2_passive_1.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:wind_wizard_tier_2_passive_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_2_passive_2",
+                    "title": "spell.mrpgc_skill_tree.wind_wizard_tier_2_passive_2.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/wind_wizard_tier_2_passive_2.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:wind_wizard_tier_2_passive_2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_3_spell_1_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.wind_wizard_tier_3_spell_1_modifier_1.name",
+                    "icon_path": "elemental_wizards_rpg:textures/spell/wind_updraft.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:wind_wizard_tier_3_spell_1_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_3_spell_1_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.wind_wizard_tier_3_spell_1_modifier_2.name",
+                    "icon_path": "elemental_wizards_rpg:textures/spell/wind_updraft.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:wind_wizard_tier_3_spell_1_modifier_2"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_3_spell_2_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.wind_wizard_tier_3_spell_2_modifier_1.name",
+                    "icon_path": "elemental_wizards_rpg:textures/spell/wind_windfield.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:wind_wizard_tier_3_spell_2_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_3_spell_2_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.wind_wizard_tier_3_spell_2_modifier_2.name",
+                    "icon_path": "elemental_wizards_rpg:textures/spell/wind_windfield.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:wind_wizard_tier_3_spell_2_modifier_2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_3_passive_1",
+                    "title": "spell.mrpgc_skill_tree.wind_wizard_tier_3_passive_1.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/wind_wizard_tier_3_passive_1.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:wind_wizard_tier_3_passive_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_3_passive_2",
+                    "title": "spell.mrpgc_skill_tree.wind_wizard_tier_3_passive_2.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/wind_wizard_tier_3_passive_2.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:wind_wizard_tier_3_passive_2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_4_spell_1_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.wind_wizard_tier_4_spell_1_modifier_1.name",
+                    "icon_path": "elemental_wizards_rpg:textures/spell/wind_tornado.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:wind_wizard_tier_4_spell_1_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_4_spell_1_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.wind_wizard_tier_4_spell_1_modifier_2.name",
+                    "icon_path": "elemental_wizards_rpg:textures/spell/wind_tornado.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:wind_wizard_tier_4_spell_1_modifier_2"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_4_spell_2_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.wind_wizard_tier_4_spell_2_modifier_1.name",
+                    "icon_path": "elemental_wizards_rpg:textures/spell/wind_stormdraft.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:wind_wizard_tier_4_spell_2_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:wind_wizard_tier_4_spell_2_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.wind_wizard_tier_4_spell_2_modifier_2.name",
+                    "icon_path": "elemental_wizards_rpg:textures/spell/wind_stormdraft.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:wind_wizard_tier_4_spell_2_modifier_2"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

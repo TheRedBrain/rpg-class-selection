@@ -1,0 +1,323 @@
+{
+    "class_identifier": "rpgclassselection:deadeye",
+    "description": "class_selection_screen.rpgclassselection.deadeye.description",
+    "locked_description": "class_selection_screen.rpgclassselection.deadeye.locked_description",
+    "upgrade_entry_group_list": [
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_2_spell_1",
+                    "title": "spell.archers_expansion.fast_shot.name",
+                    "icon_path": "archers_expansion:textures/spell/fast_shot.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "archers_expansion:fast_shot"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_2_spell_2",
+                    "title": "spell.archers_expansion.bouncing_arrow.name",
+                    "icon_path": "archers_expansion:textures/spell/bouncing_arrow.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "archers_expansion:bouncing_arrow"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_3_spell_1",
+                    "title": "spell.archers_expansion.venom_cask.name",
+                    "icon_path": "archers_expansion:textures/spell/venom_cask.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "archers_expansion:venom_cask"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_3_spell_2",
+                    "title": "spell.archers_expansion.disabling_shot.name",
+                    "icon_path": "archers_expansion:textures/spell/disabling_shot.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "archers_expansion:disabling_shot"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_4_spell_1",
+                    "title": "spell.archers_expansion.choking_gas.name",
+                    "icon_path": "archers_expansion:textures/spell/choking_gas.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "archers_expansion:choking_gas"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_4_spell_2",
+                    "title": "spell.archers_expansion.alter_ego.name",
+                    "icon_path": "archers_expansion:textures/spell/alter_ego.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "archers_expansion:alter_ego"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_5_spell_1",
+                    "title": "spell.archers_expansion.infiltrators_arrow.name",
+                    "icon_path": "archers_expansion:textures/spell/infiltrators_arrow.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "archers_expansion:infiltrators_arrow"
+                        }
+                    ]
+                }
+            ]
+        },
+        {},
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_1_passive_1",
+                    "title": "spell.mrpgc_skill_tree.deadeye_tier_1_passive_1.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/deadeye_tier_1_passive_1.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:deadeye_tier_1_passive_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_1_passive_2",
+                    "title": "spell.mrpgc_skill_tree.deadeye_tier_1_passive_2.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/deadeye_tier_1_passive_2.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:deadeye_tier_1_passive_2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_2_spell_1_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.deadeye_tier_2_spell_1_modifier_1.name",
+                    "icon_path": "archers_expansion:textures/spell/fast_shot.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:deadeye_tier_2_spell_1_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_2_spell_1_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.deadeye_tier_2_spell_1_modifier_2.name",
+                    "icon_path": "archers_expansion:textures/spell/fast_shot.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:deadeye_tier_2_spell_1_modifier_2"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_2_spell_2_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.deadeye_tier_2_spell_2_modifier_1.name",
+                    "icon_path": "archers_expansion:textures/spell/bouncing_arrow.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:deadeye_tier_2_spell_2_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_2_spell_2_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.deadeye_tier_2_spell_2_modifier_2.name",
+                    "icon_path": "archers_expansion:textures/spell/bouncing_arrow.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:deadeye_tier_2_spell_2_modifier_2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_2_passive_1",
+                    "title": "spell.mrpgc_skill_tree.deadeye_tier_2_passive_1.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/deadeye_tier_2_passive_1.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:deadeye_tier_2_passive_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_2_passive_2",
+                    "title": "spell.mrpgc_skill_tree.deadeye_tier_2_passive_2.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/deadeye_tier_2_passive_2.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:deadeye_tier_2_passive_2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_3_spell_1_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.deadeye_tier_3_spell_1_modifier_1.name",
+                    "icon_path": "archers_expansion:textures/spell/venom_cask.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:deadeye_tier_3_spell_1_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_3_spell_1_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.deadeye_tier_3_spell_1_modifier_2.name",
+                    "icon_path": "archers_expansion:textures/spell/venom_cask.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:deadeye_tier_3_spell_1_modifier_2"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_3_spell_2_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.deadeye_tier_3_spell_2_modifier_1.name",
+                    "icon_path": "archers_expansion:textures/spell/disabling_shot.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:deadeye_tier_3_spell_2_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_3_spell_2_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.deadeye_tier_3_spell_2_modifier_2.name",
+                    "icon_path": "archers_expansion:textures/spell/disabling_shot.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:deadeye_tier_3_spell_2_modifier_2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_3_passive_1",
+                    "title": "spell.mrpgc_skill_tree.deadeye_tier_3_passive_1.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/deadeye_tier_3_passive_1.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:deadeye_tier_3_passive_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_3_passive_2",
+                    "title": "spell.mrpgc_skill_tree.deadeye_tier_3_passive_2.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/deadeye_tier_3_passive_2.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:deadeye_tier_3_passive_2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_4_spell_1_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.deadeye_tier_4_spell_1_modifier_1.name",
+                    "icon_path": "archers_expansion:textures/spell/choking_gas.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:deadeye_tier_4_spell_1_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_4_spell_1_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.deadeye_tier_4_spell_1_modifier_2.name",
+                    "icon_path": "archers_expansion:textures/spell/choking_gas.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:deadeye_tier_4_spell_1_modifier_2"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_4_spell_2_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.deadeye_tier_4_spell_2_modifier_1.name",
+                    "icon_path": "archers_expansion:textures/spell/alter_ego.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:deadeye_tier_4_spell_2_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:deadeye_tier_4_spell_2_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.deadeye_tier_4_spell_2_modifier_2.name",
+                    "icon_path": "archers_expansion:textures/spell/alter_ego.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:deadeye_tier_4_spell_2_modifier_2"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

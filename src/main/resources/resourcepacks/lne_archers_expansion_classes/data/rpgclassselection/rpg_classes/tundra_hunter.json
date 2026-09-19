@@ -1,0 +1,323 @@
+{
+    "class_identifier": "rpgclassselection:tundra_hunter",
+    "description": "class_selection_screen.rpgclassselection.tundra_hunter.description",
+    "locked_description": "class_selection_screen.rpgclassselection.tundra_hunter.locked_description",
+    "upgrade_entry_group_list": [
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_2_spell_1",
+                    "title": "spell.archers_expansion.frozen_pact.name",
+                    "icon_path": "archers_expansion:textures/spell/frozen_pact.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "archers_expansion:frozen_pact"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_2_spell_2",
+                    "title": "spell.archers_expansion.frozen_shot.name",
+                    "icon_path": "archers_expansion:textures/spell/frozen_shot.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "archers_expansion:frozen_shot"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_3_spell_1",
+                    "title": "spell.archers_expansion.arctic_volley.name",
+                    "icon_path": "archers_expansion:textures/spell/arctic_volley.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "archers_expansion:arctic_volley"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_3_spell_1",
+                    "title": "spell.archers_expansion.frozen_fusillade.name",
+                    "icon_path": "archers_expansion:textures/spell/frozen_fusillade.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "archers_expansion:frozen_fusillade"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_4_spell_1",
+                    "title": "spell.archers_expansion.enchanted_crystal_arrow.name",
+                    "icon_path": "archers_expansion:textures/spell/enchanted_crystal_arrow.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "archers_expansion:enchanted_crystal_arrow"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_4_spell_1",
+                    "title": "spell.archers_expansion.bearward.name",
+                    "icon_path": "archers_expansion:textures/spell/bearward.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "archers_expansion:bearward"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_5_spell_1",
+                    "title": "spell.archers_expansion.winters_grip.name",
+                    "icon_path": "archers_expansion:textures/spell/winters_grip.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "archers_expansion:winters_grip"
+                        }
+                    ]
+                }
+            ]
+        },
+        {},
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_1_passive_1",
+                    "title": "spell.mrpgc_skill_tree.tundra_hunter_tier_1_passive_1.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/tundra_hunter_tier_1_passive_1.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:tundra_hunter_tier_1_passive_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_1_passive_2",
+                    "title": "spell.mrpgc_skill_tree.tundra_hunter_tier_1_passive_2.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/tundra_hunter_tier_1_passive_2.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:tundra_hunter_tier_1_passive_2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_2_spell_1_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.tundra_hunter_tier_2_spell_1_modifier_1.name",
+                    "icon_path": "archers_expansion:textures/spell/frozen_pact.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:tundra_hunter_tier_2_spell_1_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_2_spell_1_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.tundra_hunter_tier_2_spell_1_modifier_2.name",
+                    "icon_path": "archers_expansion:textures/spell/frozen_pact.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:tundra_hunter_tier_2_spell_1_modifier_2"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_2_spell_2_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.tundra_hunter_tier_2_spell_2_modifier_1.name",
+                    "icon_path": "archers_expansion:textures/spell/frozen_shot.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:tundra_hunter_tier_2_spell_2_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_2_spell_2_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.tundra_hunter_tier_2_spell_2_modifier_2.name",
+                    "icon_path": "archers_expansion:textures/spell/frozen_shot.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:tundra_hunter_tier_2_spell_2_modifier_2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_2_passive_1",
+                    "title": "spell.mrpgc_skill_tree.tundra_hunter_tier_2_passive_1.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/tundra_hunter_tier_2_passive_1.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:tundra_hunter_tier_2_passive_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_2_passive_2",
+                    "title": "spell.mrpgc_skill_tree.tundra_hunter_tier_2_passive_2.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/tundra_hunter_tier_2_passive_2.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:tundra_hunter_tier_2_passive_2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_3_spell_1_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.tundra_hunter_tier_3_spell_1_modifier_1.name",
+                    "icon_path": "archers_expansion:textures/spell/arctic_volley.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:tundra_hunter_tier_3_spell_1_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_3_spell_1_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.tundra_hunter_tier_3_spell_1_modifier_2.name",
+                    "icon_path": "archers_expansion:textures/spell/arctic_volley.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:tundra_hunter_tier_3_spell_1_modifier_2"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_3_spell_2_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.tundra_hunter_tier_3_spell_2_modifier_1.name",
+                    "icon_path": "archers_expansion:textures/spell/frozen_fusillade.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:tundra_hunter_tier_3_spell_2_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_3_spell_2_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.tundra_hunter_tier_3_spell_2_modifier_2.name",
+                    "icon_path": "archers_expansion:textures/spell/frozen_fusillade.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:tundra_hunter_tier_3_spell_2_modifier_2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_3_passive_1",
+                    "title": "spell.mrpgc_skill_tree.tundra_hunter_tier_3_passive_1.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/tundra_hunter_tier_3_passive_1.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:tundra_hunter_tier_3_passive_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_3_passive_2",
+                    "title": "spell.mrpgc_skill_tree.tundra_hunter_tier_3_passive_2.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/tundra_hunter_tier_3_passive_2.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:tundra_hunter_tier_3_passive_2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_4_spell_1_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.tundra_hunter_tier_4_spell_1_modifier_1.name",
+                    "icon_path": "archers_expansion:textures/spell/enchanted_crystal_arrow.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:tundra_hunter_tier_4_spell_1_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_4_spell_1_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.tundra_hunter_tier_4_spell_1_modifier_2.name",
+                    "icon_path": "archers_expansion:textures/spell/enchanted_crystal_arrow.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:tundra_hunter_tier_4_spell_1_modifier_2"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_4_spell_2_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.tundra_hunter_tier_4_spell_2_modifier_1.name",
+                    "icon_path": "archers_expansion:textures/spell/bearward.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:tundra_hunter_tier_4_spell_2_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:tundra_hunter_tier_4_spell_2_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.tundra_hunter_tier_4_spell_2_modifier_2.name",
+                    "icon_path": "archers_expansion:textures/spell/bearward.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:tundra_hunter_tier_4_spell_2_modifier_2"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
