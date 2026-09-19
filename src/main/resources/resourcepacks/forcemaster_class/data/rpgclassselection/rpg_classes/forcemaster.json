@@ -15,6 +15,17 @@
                             "spell_identifier": "forcemaster_rpg:stonehand"
                         }
                     ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_2_spell_2",
+                    "title": "spell.forcemaster_rpg.stonehand.name",
+                    "icon_path": "forcemaster_rpg:textures/spell/stonehand.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "forcemaster_rpg:baraqijal_esna"
+                        }
+                    ]
                 }
             ]
         },
@@ -30,6 +41,17 @@
                             "spell_identifier": "forcemaster_rpg:belial_smashing"
                         }
                     ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_3_spell_2",
+                    "title": "spell.forcemaster_rpg.nen_sphere.name",
+                    "icon_path": "forcemaster_rpg:textures/spell/nen_sphere.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "forcemaster_rpg:nen_sphere"
+                        }
+                    ]
                 }
             ]
         },
@@ -37,6 +59,17 @@
             "upgrade_entry_list": [
                 {
                     "upgrade_identifier": "rpgclassselection:forcemaster_tier_4_spell_1",
+                    "title": "spell.forcemaster_rpg.sonic_hand.name",
+                    "icon_path": "forcemaster_rpg:textures/spell/sonic_hand.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "forcemaster_rpg:sonic_hand"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_4_spell_2",
                     "title": "spell.forcemaster_rpg.asal.name",
                     "icon_path": "forcemaster_rpg:textures/spell/asal.png",
                     "component_list": [
@@ -53,76 +86,72 @@
         {
             "upgrade_entry_list": [
                 {
-                    "upgrade_identifier": "rpgclassselection:forcemaster_modifier_a_1",
-                    "title": "spell.mrpgc_skill_tree.forcemaster_spec_a_modifier_1.name",
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_1_passive_1",
+                    "title": "spell.mrpgc_skill_tree.forcemaster_tier_1_passive_1.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/forcemaster_tier_1_passive_1.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:forcemaster_tier_1_passive_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_1_passive_2",
+                    "title": "spell.mrpgc_skill_tree.forcemaster_tier_1_passive_2.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/forcemaster_tier_1_passive_2.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:forcemaster_tier_1_passive_2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_2_spell_1_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.forcemaster_tier_2_spell_1_modifier_1.name",
                     "icon_path": "forcemaster_rpg:textures/spell/stonehand.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:forcemaster_spec_a_modifier_1"
+                            "spell_identifier": "mrpgc_skill_tree:forcemaster_tier_2_spell_1_modifier_1"
                         }
                     ]
                 },
                 {
-                    "upgrade_identifier": "rpgclassselection:forcemaster_modifier_b_1",
-                    "title": "spell.mrpgc_skill_tree.forcemaster_spec_b_modifier_1.name",
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_2_spell_1_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.forcemaster_tier_2_spell_1_modifier_2.name",
                     "icon_path": "forcemaster_rpg:textures/spell/stonehand.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:forcemaster_spec_b_modifier_1"
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "upgrade_entry_list": [
-                {
-                    "upgrade_identifier": "rpgclassselection:forcemaster_passive_a_1",
-                    "title": "spell.mrpgc_skill_tree.forcemaster_spec_a_passive_1.name",
-                    "icon_path": "mrpgc_skill_tree:textures/spell/forcemaster_spec_a_passive_1.png",
-                    "component_list": [
-                        {
-                            "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:forcemaster_spec_a_passive_1"
+                            "spell_identifier": "mrpgc_skill_tree:forcemaster_tier_2_spell_1_modifier_2"
                         }
                     ]
                 },
                 {
-                    "upgrade_identifier": "rpgclassselection:forcemaster_passive_b_1",
-                    "title": "spell.mrpgc_skill_tree.forcemaster_spec_b_passive_1.name",
-                    "icon_path": "mrpgc_skill_tree:textures/spell/forcemaster_spec_b_passive_1.png",
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_2_spell_2_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.forcemaster_tier_2_spell_2_modifier_1.name",
+                    "icon_path": "forcemaster_rpg:textures/spell/baraqijal_esna.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:forcemaster_spec_b_passive_1"
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "upgrade_entry_list": [
-                {
-                    "upgrade_identifier": "rpgclassselection:forcemaster_modifier_a_2",
-                    "title": "spell.mrpgc_skill_tree.forcemaster_spec_a_modifier_2.name",
-                    "icon_path": "forcemaster_rpg:textures/spell/burstcrack.png",
-                    "component_list": [
-                        {
-                            "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:forcemaster_spec_a_modifier_2"
+                            "spell_identifier": "mrpgc_skill_tree:forcemaster_tier_2_spell_2_modifier_1"
                         }
                     ]
                 },
                 {
-                    "upgrade_identifier": "rpgclassselection:forcemaster_modifier_b_2",
-                    "title": "spell.mrpgc_skill_tree.forcemaster_spec_b_modifier_2.name",
-                    "icon_path": "forcemaster_rpg:textures/spell/burstcrack.png",
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_2_spell_2_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.forcemaster_tier_2_spell_2_modifier_2.name",
+                    "icon_path": "forcemaster_rpg:textures/spell/baraqijal_esna.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:forcemaster_spec_b_modifier_2"
+                            "spell_identifier": "mrpgc_skill_tree:forcemaster_tier_2_spell_2_modifier_2"
                         }
                     ]
                 }
@@ -131,24 +160,24 @@
         {
             "upgrade_entry_list": [
                 {
-                    "upgrade_identifier": "rpgclassselection:forcemaster_passive_a_2",
-                    "title": "spell.mrpgc_skill_tree.forcemaster_spec_a_passive_2.name",
-                    "icon_path": "mrpgc_skill_tree:textures/spell/forcemaster_spec_a_passive_2.png",
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_2_passive_1",
+                    "title": "spell.mrpgc_skill_tree.forcemaster_tier_2_passive_1.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/forcemaster_tier_2_passive_1.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:forcemaster_spec_a_passive_2"
+                            "spell_identifier": "mrpgc_skill_tree:forcemaster_tier_2_passive_1"
                         }
                     ]
                 },
                 {
-                    "upgrade_identifier": "rpgclassselection:forcemaster_passive_b_2",
-                    "title": "spell.mrpgc_skill_tree.forcemaster_spec_b_passive_2.name",
-                    "icon_path": "mrpgc_skill_tree:textures/spell/forcemaster_spec_b_passive_2.png",
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_2_passive_2",
+                    "title": "spell.mrpgc_skill_tree.forcemaster_tier_2_passive_2.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/forcemaster_tier_2_passive_2.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:forcemaster_spec_b_passive_2"
+                            "spell_identifier": "mrpgc_skill_tree:forcemaster_tier_2_passive_2"
                         }
                     ]
                 }
@@ -157,24 +186,46 @@
         {
             "upgrade_entry_list": [
                 {
-                    "upgrade_identifier": "rpgclassselection:forcemaster_modifier_a_3",
-                    "title": "spell.mrpgc_skill_tree.forcemaster_spec_a_modifier_3.name",
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_3_spell_1_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.forcemaster_tier_3_spell_1_modifier_1.name",
                     "icon_path": "forcemaster_rpg:textures/spell/belial_smashing.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:forcemaster_spec_a_modifier_3"
+                            "spell_identifier": "mrpgc_skill_tree:forcemaster_tier_3_spell_1_modifier_1"
                         }
                     ]
                 },
                 {
-                    "upgrade_identifier": "rpgclassselection:forcemaster_modifier_b_3",
-                    "title": "spell.mrpgc_skill_tree.forcemaster_spec_b_modifier_3.name",
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_3_spell_1_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.forcemaster_tier_3_spell_1_modifier_2.name",
                     "icon_path": "forcemaster_rpg:textures/spell/belial_smashing.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:forcemaster_spec_b_modifier_3"
+                            "spell_identifier": "mrpgc_skill_tree:forcemaster_tier_3_spell_1_modifier_2"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_3_spell_2_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.forcemaster_tier_3_spell_2_modifier_1.name",
+                    "icon_path": "forcemaster_rpg:textures/spell/nen_sphere.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:forcemaster_tier_3_spell_2_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_3_spell_2_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.forcemaster_tier_3_spell_2_modifier_2.name",
+                    "icon_path": "forcemaster_rpg:textures/spell/nen_sphere.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:forcemaster_tier_3_spell_2_modifier_2"
                         }
                     ]
                 }
@@ -183,24 +234,24 @@
         {
             "upgrade_entry_list": [
                 {
-                    "upgrade_identifier": "rpgclassselection:forcemaster_passive_a_3",
-                    "title": "spell.mrpgc_skill_tree.forcemaster_spec_a_passive_3.name",
-                    "icon_path": "mrpgc_skill_tree:textures/spell/forcemaster_spec_a_passive_3.png",
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_3_passive_1",
+                    "title": "spell.mrpgc_skill_tree.forcemaster_tier_3_passive_1.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/forcemaster_tier_3_passive_1.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:forcemaster_spec_a_passive_3"
+                            "spell_identifier": "mrpgc_skill_tree:forcemaster_tier_3_passive_1"
                         }
                     ]
                 },
                 {
-                    "upgrade_identifier": "rpgclassselection:forcemaster_passive_b_3",
-                    "title": "spell.mrpgc_skill_tree.forcemaster_spec_b_passive_3.name",
-                    "icon_path": "mrpgc_skill_tree:textures/spell/forcemaster_spec_b_passive_3.png",
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_3_passive_2",
+                    "title": "spell.mrpgc_skill_tree.forcemaster_tier_3_passive_2.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/forcemaster_tier_3_passive_2.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:forcemaster_spec_b_passive_3"
+                            "spell_identifier": "mrpgc_skill_tree:forcemaster_tier_3_passive_2"
                         }
                     ]
                 }
@@ -209,24 +260,46 @@
         {
             "upgrade_entry_list": [
                 {
-                    "upgrade_identifier": "rpgclassselection:forcemaster_modifier_a_4",
-                    "title": "spell.mrpgc_skill_tree.forcemaster_spec_a_modifier_4.name",
-                    "icon_path": "forcemaster_rpg:textures/spell/asal.png",
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_4_spell_1_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.forcemaster_tier_4_spell_1_modifier_1.name",
+                    "icon_path": "forcemaster_rpg:textures/spell/sonic_hand.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:forcemaster_spec_a_modifier_4"
+                            "spell_identifier": "mrpgc_skill_tree:forcemaster_tier_4_spell_1_modifier_1"
                         }
                     ]
                 },
                 {
-                    "upgrade_identifier": "rpgclassselection:forcemaster_modifier_b_4",
-                    "title": "spell.mrpgc_skill_tree.forcemaster_spec_b_modifier_4.name",
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_4_spell_1_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.forcemaster_tier_4_spell_1_modifier_2.name",
+                    "icon_path": "forcemaster_rpg:textures/spell/sonic_hand.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:forcemaster_tier_4_spell_1_modifier_2"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_4_spell_2_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.forcemaster_tier_4_spell_2_modifier_1.name",
                     "icon_path": "forcemaster_rpg:textures/spell/asal.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:forcemaster_spec_b_modifier_4"
+                            "spell_identifier": "mrpgc_skill_tree:forcemaster_tier_4_spell_2_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:forcemaster_tier_4_spell_2_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.forcemaster_tier_4_spell_2_modifier_2.name",
+                    "icon_path": "forcemaster_rpg:textures/spell/asal.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:forcemaster_tier_4_spell_2_modifier_2"
                         }
                     ]
                 }

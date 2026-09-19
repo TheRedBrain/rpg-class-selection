@@ -33,23 +33,23 @@
             "upgrade_entry_list": [
                 {
                     "upgrade_identifier": "rpgclassselection:bard_tier_3_spell_1",
-                    "title": "spell.bards_rpg.wardens_paean.name",
-                    "icon_path": "bards_rpg:textures/spell/wardens_paean.png",
-                    "component_list": [
-                        {
-                            "type": "spell",
-                            "spell_identifier": "bards_rpg:wardens_paean"
-                        }
-                    ]
-                },
-                {
-                    "upgrade_identifier": "rpgclassselection:bard_tier_3_spell_2",
                     "title": "spell.bards_rpg.encore.name",
                     "icon_path": "bards_rpg:textures/spell/encore.png",
                     "component_list": [
                         {
                             "type": "spell",
                             "spell_identifier": "bards_rpg:encore"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:bard_tier_3_spell_2",
+                    "title": "spell.bards_rpg.wardens_paean.name",
+                    "icon_path": "bards_rpg:textures/spell/wardens_paean.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "bards_rpg:wardens_paean"
                         }
                     ]
                 }
@@ -114,7 +114,7 @@
                 {
                     "upgrade_identifier": "rpgclassselection:bard_tier_2_spell_1_modifier_1",
                     "title": "spell.bards_rpg.bard_tier_2_spell_1_modifier_1.name",
-                    "icon_path": "bards_rpg:textures/spell/barkskin.png",
+                    "icon_path": "bards_rpg:textures/spell/magical_ballad.png",
                     "component_list": [
                         {
                             "type": "spell",
@@ -125,11 +125,33 @@
                 {
                     "upgrade_identifier": "rpgclassselection:bard_tier_2_spell_1_modifier_2",
                     "title": "spell.bards_rpg.bard_tier_2_spell_1_modifier_2.name",
-                    "icon_path": "bards_rpg:textures/spell/barkskin.png",
+                    "icon_path": "bards_rpg:textures/spell/magical_ballad.png",
                     "component_list": [
                         {
                             "type": "spell",
                             "spell_identifier": "bards_rpg:bard_tier_2_spell_1_modifier_2"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:bard_tier_2_spell_2_modifier_1",
+                    "title": "spell.bards_rpg.bard_tier_2_spell_2_modifier_1.name",
+                    "icon_path": "bards_rpg:textures/spell/vicious_mockery.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "bards_rpg:bard_tier_2_spell_2_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:bard_tier_2_spell_2_modifier_2",
+                    "title": "spell.bards_rpg.bard_tier_2_spell_2_modifier_2.name",
+                    "icon_path": "bards_rpg:textures/spell/vicious_mockery.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "bards_rpg:bard_tier_2_spell_2_modifier_2"
                         }
                     ]
                 }
@@ -166,7 +188,7 @@
                 {
                     "upgrade_identifier": "rpgclassselection:bard_tier_3_spell_1_modifier_1",
                     "title": "spell.bards_rpg.bard_tier_3_spell_1_modifier_1.name",
-                    "icon_path": "bards_rpg:textures/spell/vine_whip.png",
+                    "icon_path": "bards_rpg:textures/spell/encore.png",
                     "component_list": [
                         {
                             "type": "spell",
@@ -177,11 +199,33 @@
                 {
                     "upgrade_identifier": "rpgclassselection:bard_tier_3_spell_1_modifier_2",
                     "title": "spell.bards_rpg.bard_tier_3_spell_1_modifier_2.name",
-                    "icon_path": "bards_rpg:textures/spell/vine_whip.png",
+                    "icon_path": "bards_rpg:textures/spell/encore.png",
                     "component_list": [
                         {
                             "type": "spell",
                             "spell_identifier": "bards_rpg:bard_tier_3_spell_1_modifier_2"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:bard_tier_3_spell_2_modifier_1",
+                    "title": "spell.bards_rpg.bard_tier_3_spell_2_modifier_1.name",
+                    "icon_path": "bards_rpg:textures/spell/wardens_paean.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "bards_rpg:bard_tier_3_spell_2_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:bard_tier_3_spell_2_modifier_2",
+                    "title": "spell.bards_rpg.bard_tier_3_spell_2_modifier_2.name",
+                    "icon_path": "bards_rpg:textures/spell/wardens_paean.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "bards_rpg:bard_tier_3_spell_2_modifier_2"
                         }
                     ]
                 }
@@ -218,7 +262,7 @@
                 {
                     "upgrade_identifier": "rpgclassselection:bard_tier_4_spell_1_modifier_1",
                     "title": "spell.bards_rpg.bard_tier_4_spell_1_modifier_1.name",
-                    "icon_path": "bards_rpg:textures/spell/mass_entanglement.png",
+                    "icon_path": "bards_rpg:textures/spell/armys_paeon.png",
                     "component_list": [
                         {
                             "type": "spell",
@@ -229,11 +273,33 @@
                 {
                     "upgrade_identifier": "rpgclassselection:bard_tier_4_spell_1_modifier_2",
                     "title": "spell.bards_rpg.bard_tier_4_spell_1_modifier_2.name",
-                    "icon_path": "bards_rpg:textures/spell/mass_entanglement.png",
+                    "icon_path": "bards_rpg:textures/spell/armys_paeon.png",
                     "component_list": [
                         {
                             "type": "spell",
                             "spell_identifier": "bards_rpg:bard_tier_4_spell_1_modifier_2"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:bard_tier_4_spell_2_modifier_1",
+                    "title": "spell.bards_rpg.bard_tier_4_spell_2_modifier_1.name",
+                    "icon_path": "bards_rpg:textures/spell/crescendo.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "bards_rpg:bard_tier_4_spell_2_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:bard_tier_4_spell_2_modifier_2",
+                    "title": "spell.bards_rpg.bard_tier_4_spell_2_modifier_2.name",
+                    "icon_path": "bards_rpg:textures/spell/crescendo.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "bards_rpg:bard_tier_4_spell_2_modifier_2"
                         }
                     ]
                 }

@@ -7,23 +7,23 @@
             "upgrade_entry_list": [
                 {
                     "upgrade_identifier": "rpgclassselection:war_archer_tier_2_spell_1",
-                    "title": "spell.archers_expansion.dual_shot.name",
-                    "icon_path": "archers_expansion:textures/spell/dual_shot.png",
-                    "component_list": [
-                        {
-                            "type": "spell",
-                            "spell_identifier": "archers_expansion:dual_shot"
-                        }
-                    ]
-                },
-                {
-                    "upgrade_identifier": "rpgclassselection:war_archer_tier_2_spell_2",
                     "title": "spell.archers_expansion.smoldering_arrow.name",
                     "icon_path": "archers_expansion:textures/spell/smoldering_arrow.png",
                     "component_list": [
                         {
                             "type": "spell",
                             "spell_identifier": "archers_expansion:smoldering_arrow"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_2_spell_2",
+                    "title": "spell.archers_expansion.dual_shot.name",
+                    "icon_path": "archers_expansion:textures/spell/dual_shot.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "archers_expansion:dual_shot"
                         }
                     ]
                 }
@@ -33,6 +33,17 @@
             "upgrade_entry_list": [
                 {
                     "upgrade_identifier": "rpgclassselection:war_archer_tier_3_spell_1",
+                    "title": "spell.archers_expansion.explosive_barrel.name",
+                    "icon_path": "archers_expansion:textures/spell/explosive_barrel.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "archers_expansion:explosive_barrel"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_3_spell_2",
                     "title": "spell.archers_expansion.point_blank_shot.name",
                     "icon_path": "archers_expansion:textures/spell/point_blank_shot.png",
                     "component_list": [
@@ -48,6 +59,17 @@
             "upgrade_entry_list": [
                 {
                     "upgrade_identifier": "rpgclassselection:war_archer_tier_4_spell_1",
+                    "title": "spell.archers_expansion.scorched_earth.name",
+                    "icon_path": "archers_expansion:textures/spell/scorched_earth.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "archers_expansion:scorched_earth"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_4_spell_2",
                     "title": "spell.archers_expansion.pin_down.name",
                     "icon_path": "archers_expansion:textures/spell/pin_down.png",
                     "component_list": [
@@ -78,76 +100,72 @@
         {
             "upgrade_entry_list": [
                 {
-                    "upgrade_identifier": "rpgclassselection:war_archer_modifier_a_1",
-                    "title": "spell.mrpgc_skill_tree.war_archer_spec_a_modifier_1.name",
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_1_passive_1",
+                    "title": "spell.mrpgc_skill_tree.war_archer_tier_1_passive_1.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/war_archer_tier_1_passive_1.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:war_archer_tier_1_passive_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_1_passive_2",
+                    "title": "spell.mrpgc_skill_tree.war_archer_tier_1_passive_2.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/war_archer_tier_1_passive_2.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:war_archer_tier_1_passive_2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "upgrade_entry_list": [
+                {
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_2_spell_1_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.war_archer_tier_2_spell_1_modifier_1.name",
                     "icon_path": "archers_expansion:textures/spell/smoldering_arrow.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:war_archer_spec_a_modifier_1"
+                            "spell_identifier": "mrpgc_skill_tree:war_archer_tier_2_spell_1_modifier_1"
                         }
                     ]
                 },
                 {
-                    "upgrade_identifier": "rpgclassselection:war_archer_modifier_b_1",
-                    "title": "spell.mrpgc_skill_tree.war_archer_spec_b_modifier_1.name",
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_2_spell_1_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.war_archer_tier_2_spell_1_modifier_2.name",
                     "icon_path": "archers_expansion:textures/spell/smoldering_arrow.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:war_archer_spec_b_modifier_1"
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "upgrade_entry_list": [
-                {
-                    "upgrade_identifier": "rpgclassselection:war_archer_passive_a_1",
-                    "title": "spell.mrpgc_skill_tree.war_archer_spec_a_passive_1.name",
-                    "icon_path": "mrpgc_skill_tree:textures/spell/war_archer_spec_a_passive_1.png",
-                    "component_list": [
-                        {
-                            "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:war_archer_spec_a_passive_1"
+                            "spell_identifier": "mrpgc_skill_tree:war_archer_tier_2_spell_1_modifier_2"
                         }
                     ]
                 },
                 {
-                    "upgrade_identifier": "rpgclassselection:war_archer_passive_b_1",
-                    "title": "spell.mrpgc_skill_tree.war_archer_spec_b_passive_1.name",
-                    "icon_path": "mrpgc_skill_tree:textures/spell/war_archer_spec_b_passive_1.png",
-                    "component_list": [
-                        {
-                            "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:war_archer_spec_b_passive_1"
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "upgrade_entry_list": [
-                {
-                    "upgrade_identifier": "rpgclassselection:war_archer_modifier_a_2",
-                    "title": "spell.mrpgc_skill_tree.war_archer_spec_a_modifier_2.name",
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_2_spell_2_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.war_archer_tier_2_spell_2_modifier_1.name",
                     "icon_path": "archers_expansion:textures/spell/dual_shot.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:war_archer_spec_a_modifier_2"
+                            "spell_identifier": "mrpgc_skill_tree:war_archer_tier_2_spell_2_modifier_1"
                         }
                     ]
                 },
                 {
-                    "upgrade_identifier": "rpgclassselection:war_archer_modifier_b_2",
-                    "title": "spell.mrpgc_skill_tree.war_archer_spec_b_modifier_2.name",
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_2_spell_2_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.war_archer_tier_2_spell_2_modifier_2.name",
                     "icon_path": "archers_expansion:textures/spell/dual_shot.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:war_archer_spec_b_modifier_2"
+                            "spell_identifier": "mrpgc_skill_tree:war_archer_tier_2_spell_2_modifier_2"
                         }
                     ]
                 }
@@ -156,24 +174,24 @@
         {
             "upgrade_entry_list": [
                 {
-                    "upgrade_identifier": "rpgclassselection:war_archer_passive_a_2",
-                    "title": "spell.mrpgc_skill_tree.war_archer_spec_a_passive_2.name",
-                    "icon_path": "mrpgc_skill_tree:textures/spell/war_archer_spec_a_passive_2.png",
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_2_passive_1",
+                    "title": "spell.mrpgc_skill_tree.war_archer_tier_2_passive_1.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/war_archer_tier_2_passive_1.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:war_archer_spec_a_passive_2"
+                            "spell_identifier": "mrpgc_skill_tree:war_archer_tier_2_passive_1"
                         }
                     ]
                 },
                 {
-                    "upgrade_identifier": "rpgclassselection:war_archer_passive_b_2",
-                    "title": "spell.mrpgc_skill_tree.war_archer_spec_b_passive_2.name",
-                    "icon_path": "mrpgc_skill_tree:textures/spell/war_archer_spec_b_passive_2.png",
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_2_passive_2",
+                    "title": "spell.mrpgc_skill_tree.war_archer_tier_2_passive_2.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/war_archer_tier_2_passive_2.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:war_archer_spec_b_passive_2"
+                            "spell_identifier": "mrpgc_skill_tree:war_archer_tier_2_passive_2"
                         }
                     ]
                 }
@@ -182,24 +200,46 @@
         {
             "upgrade_entry_list": [
                 {
-                    "upgrade_identifier": "rpgclassselection:war_archer_modifier_a_3",
-                    "title": "spell.mrpgc_skill_tree.war_archer_spec_a_modifier_3.name",
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_3_spell_1_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.war_archer_tier_3_spell_1_modifier_1.name",
+                    "icon_path": "archers_expansion:textures/spell/explosive_barrel.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:war_archer_tier_3_spell_1_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_3_spell_1_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.war_archer_tier_3_spell_1_modifier_2.name",
+                    "icon_path": "archers_expansion:textures/spell/explosive_barrel.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:war_archer_tier_3_spell_1_modifier_2"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_3_spell_2_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.war_archer_tier_3_spell_2_modifier_1.name",
                     "icon_path": "archers_expansion:textures/spell/point_blank_shot.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:war_archer_spec_a_modifier_3"
+                            "spell_identifier": "mrpgc_skill_tree:war_archer_tier_3_spell_2_modifier_1"
                         }
                     ]
                 },
                 {
-                    "upgrade_identifier": "rpgclassselection:war_archer_modifier_b_3",
-                    "title": "spell.mrpgc_skill_tree.war_archer_spec_b_modifier_3.name",
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_3_spell_2_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.war_archer_tier_3_spell_2_modifier_2.name",
                     "icon_path": "archers_expansion:textures/spell/point_blank_shot.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:war_archer_spec_b_modifier_3"
+                            "spell_identifier": "mrpgc_skill_tree:war_archer_tier_3_spell_2_modifier_2"
                         }
                     ]
                 }
@@ -208,24 +248,24 @@
         {
             "upgrade_entry_list": [
                 {
-                    "upgrade_identifier": "rpgclassselection:war_archer_passive_a_3",
-                    "title": "spell.mrpgc_skill_tree.war_archer_spec_a_passive_3.name",
-                    "icon_path": "mrpgc_skill_tree:textures/spell/war_archer_spec_a_passive_3.png",
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_3_passive_1",
+                    "title": "spell.mrpgc_skill_tree.war_archer_tier_3_passive_1.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/war_archer_tier_3_passive_1.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:war_archer_spec_a_passive_3"
+                            "spell_identifier": "mrpgc_skill_tree:war_archer_tier_3_passive_1"
                         }
                     ]
                 },
                 {
-                    "upgrade_identifier": "rpgclassselection:war_archer_passive_b_3",
-                    "title": "spell.mrpgc_skill_tree.war_archer_spec_b_passive_3.name",
-                    "icon_path": "mrpgc_skill_tree:textures/spell/war_archer_spec_b_passive_3.png",
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_3_passive_2",
+                    "title": "spell.mrpgc_skill_tree.war_archer_tier_3_passive_2.name",
+                    "icon_path": "mrpgc_skill_tree:textures/spell/war_archer_tier_3_passive_2.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:war_archer_spec_b_passive_3"
+                            "spell_identifier": "mrpgc_skill_tree:war_archer_tier_3_passive_2"
                         }
                     ]
                 }
@@ -234,24 +274,46 @@
         {
             "upgrade_entry_list": [
                 {
-                    "upgrade_identifier": "rpgclassselection:war_archer_modifier_a_4",
-                    "title": "spell.mrpgc_skill_tree.war_archer_spec_a_modifier_4.name",
-                    "icon_path": "archers_expansion:textures/spell/pin_down.png",
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_4_spell_1_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.war_archer_tier_4_spell_1_modifier_1.name",
+                    "icon_path": "archers_expansion:textures/spell/scorched_earth.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:war_archer_spec_a_modifier_4"
+                            "spell_identifier": "mrpgc_skill_tree:war_archer_tier_4_spell_1_modifier_1"
                         }
                     ]
                 },
                 {
-                    "upgrade_identifier": "rpgclassselection:war_archer_modifier_b_4",
-                    "title": "spell.mrpgc_skill_tree.war_archer_spec_b_modifier_4.name",
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_4_spell_1_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.war_archer_tier_4_spell_1_modifier_2.name",
+                    "icon_path": "archers_expansion:textures/spell/scorched_earth.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:war_archer_tier_4_spell_1_modifier_2"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_4_spell_2_modifier_1",
+                    "title": "spell.mrpgc_skill_tree.war_archer_tier_4_spell_2_modifier_1.name",
                     "icon_path": "archers_expansion:textures/spell/pin_down.png",
                     "component_list": [
                         {
                             "type": "spell",
-                            "spell_identifier": "mrpgc_skill_tree:war_archer_spec_b_modifier_4"
+                            "spell_identifier": "mrpgc_skill_tree:war_archer_tier_4_spell_2_modifier_1"
+                        }
+                    ]
+                },
+                {
+                    "upgrade_identifier": "rpgclassselection:war_archer_tier_4_spell_2_modifier_2",
+                    "title": "spell.mrpgc_skill_tree.war_archer_tier_4_spell_2_modifier_2.name",
+                    "icon_path": "archers_expansion:textures/spell/pin_down.png",
+                    "component_list": [
+                        {
+                            "type": "spell",
+                            "spell_identifier": "mrpgc_skill_tree:war_archer_tier_4_spell_2_modifier_2"
                         }
                     ]
                 }
