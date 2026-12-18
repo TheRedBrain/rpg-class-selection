@@ -1,3 +1,30 @@
+# 1.5.0
+
+## Additions
+
+- added built-in data packs for the MRPGC Series classes + their "Loot & Explore" add-on mods by Fichte. These data packs will automatically replace the default data packs when the corresponding add-on mods are loaded.
+
+## Changes
+
+- updated MRPGC classes to their latest versions
+- classes in the class selection screen are now sorted alphabetically (based on their identifier)
+
+## Technical
+
+- added debug logs for invalid upgrade entry components (can be disabled in the server config)
+
+## TODO
+
+- built-in data packs that disable regular skill trees
+
+## TODO long term
+
+- new registry type "rpg_class_modifications"
+  - modify existing rpg_classes
+  - replace/add upgrade_entry_group
+  - replace/add upgrade_entry in specific upgrade_entry_group
+  - replace
+
 # 1.4.0
 
 ## Additions
